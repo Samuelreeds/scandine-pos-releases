@@ -1,0 +1,1 @@
+Scandine POS installers
